@@ -55,8 +55,7 @@ export default function Navbar() {
             >
               {/* Main Button */}
               <div className="hover:text-[#f5b841] transition flex items-center gap-1 text-white cursor-pointer">
-                So Catepedia
-                <span className="text-xs">▼</span>
+                So Catepedia▼
               </div>
 
               {/* Dropdown */}
@@ -201,8 +200,7 @@ export default function Navbar() {
           >
             {/* Main Button */}
             <div className="hover:text-[#f5b841] transition flex items-center gap-1 text-white cursor-pointer">
-              So Catepedia
-              <span className="text-xs">▼</span>
+              So Catepedia▼
             </div>
 
             {/* Dropdown */}
@@ -268,7 +266,6 @@ export default function Navbar() {
         </button>
 
         <div className="flex items-center gap-2">
-          <span>🇬🇧</span>
           <select
             value={language}
             onChange={(e) => setLanguage(e.target.value)}
